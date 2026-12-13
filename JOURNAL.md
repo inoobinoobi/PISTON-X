@@ -1,4 +1,4 @@
-<img width="500" height="617" alt="03-assembled-engine" src="https://github.com/user-attachments/assets/f8050b22-f2b7-412d-9a6d-4483e3044816" />PistonX - Dev Journal
+PistonX - Dev Journal
 Date: 13 December 2026
 Software: AutoCAD 2027
 Entry 1 - Getting started with CAD
