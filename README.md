@@ -1,5 +1,7 @@
 PistonX
 PistonX is a 3D mechanical CAD project based on a single-cylinder piston. I started this project to understand how engine components fit together and how the crankshaft and connecting rod convert the piston's linear movement into rotation.
+<img width="482" height="676" alt="image" src="https://github.com/user-attachments/assets/6696f01c-021c-48f0-ae9c-d43a4fad1e0e" />
+
 
 The model was designed in AutoCAD
 Main components
